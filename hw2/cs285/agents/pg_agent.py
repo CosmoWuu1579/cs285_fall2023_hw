@@ -188,3 +188,4 @@ class PGAgent(nn.Module):
             running = rewards[t] + self.gamma * running
             result[t] = running
         return result
+
